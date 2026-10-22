@@ -1,0 +1,29 @@
+#+TITLE: Intuitive Sketching IV - Torso
+#+AUTHOR: Chris Hogan
+#+DATE: <2026-10-22 Thu>
+#+STARTUP: nologdone
+#+STARTUP: show2levels
+
+* Classes
+** Intuitive Sketching IV - Torso
+   - front
+   - back
+
+* Log
+  #+BEGIN: clocktable :scope subtree :maxlevel 6 :block thisyear
+  #+CAPTION: Clock summary at [2026-10-22 Thu 09:31], for the year 2026.
+  | Headline               | Time |      |      |      |
+  |------------------------+------+------+------+------|
+  | *Total time*             | *0:58* |      |      |      |
+  |------------------------+------+------+------+------|
+  | Log                    | 0:58 |      |      |      |
+  | \_  Week 1             |      | 0:58 |      |      |
+  | \_    <2026-10-22 Thu> |      |      | 0:58 |      |
+  | \_      Torso          |      |      |      | 0:58 |
+  #+END
+** Week 1
+*** <2026-10-22 Thu>
+**** TODO Torso
+     :LOGBOOK:
+     CLOCK: [2026-10-22 Thu 08:33]--[2026-10-22 Thu 09:31] =>  0:58
+     :END:

@@ -5,9 +5,8 @@
 * Art Supplies
 ** Arches hot press WC paper
 ** Acrylic matte medium
-** colored pencils
-** Ohuhu
-** Tombow bigger eraser
+** Staedtler, molotow and Faber Castell 0.25 mm fineliner
+** Ohuhu markers
 ** Pagather acrylic markers
 ** airbrush
 
@@ -275,8 +274,13 @@
 *** Brian Hitch (perspective)
 *** Elric
 *** Sienkiewicz - Moby Dick
-*** Allen Davis - Chest construction
+*** Allen Davis - Excalibur
+    - Chest construction
+    - leg to hip connection
 *** Ascension - Finch
+*** Jim Cheung - Smoke
+*** Whilce Portacio - Wetworks
+    - metal
 ** Traditional
 *** Charles Dana Gibson
 *** Joseph Clemont Coll
@@ -382,14 +386,12 @@
 ** TODO Adrian Smith Process
 ** Finch
 *** TODO Heads
-**** DONE youtube
-**** TODO skillshare
-**** TODO gnomon
-*** DONE Eyes
-*** DONE Noses
-*** DONE Mouth
-*** DONE Ears
-*** TODO Necks
+**** DONE Eyes
+**** DONE Noses
+**** DONE Mouth
+**** DONE Ears
+**** DONE Necks
+**** DONE Hair
 *** TODO Torso front
 *** TODO Torso back
 *** TODO Arms
@@ -399,11 +401,10 @@
 *** TODO Rendering
 *** TODO Line of Beauty
 *** TODO Clothed Figures
-*** TODO Study Other Artists
 ** Learn Squared
 *** TODO Aaron Limonick Ink Sketching classes
 ** Color With Kurt
-*** TODO Procreate
+*** DONE Procreate
 ** Watts
 *** TODO Illustration track
 ** Kazone
@@ -414,6 +415,7 @@
 *** TODO Essentials of Painting - Tiffanie Mang
 *** TODO Environment Painting and Design
 *** TODO Rembert Montald - Perspective
+*** TODO Marvel stuff
 ** Books
 *** Active
 **** TODO Anatomy - tom fox

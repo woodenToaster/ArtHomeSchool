@@ -20,7 +20,7 @@
 *** TODO Figure Drawing Phase 3
 ** TODO Year 2
 *** TODO 20 Minute Head Layins - Brian
-*** TODO Gouache Phase 1
+*** DONE Gouache Phase 1
 *** TODO Gouache Phase 2
 *** TODO Head Drawing Phase 4
 *** TODO Figure Drawing Phase 4

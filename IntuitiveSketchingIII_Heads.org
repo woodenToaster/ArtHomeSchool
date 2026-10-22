@@ -1,6 +1,6 @@
-#+TITLE: Intuitive Sketching II - Plants
+#+TITLE: Intuitive Sketching III - Heads
 #+AUTHOR: Chris Hogan
-#+DATE: <2026-08-26 Wed>
+#+DATE: <2026-09-20 Sun>
 #+STARTUP: nologdone
 #+STARTUP: show2levels
 
@@ -13,12 +13,12 @@
 
 * Log
   #+BEGIN: clocktable :scope subtree :maxlevel 6 :block thisyear
-  #+CAPTION: Clock summary at [2026-10-11 Sun 21:58], for the year 2026.
+  #+CAPTION: Clock summary at [2026-10-20 Tue 22:14], for the year 2026.
   | Headline                         | Time  |       |      |      |
   |----------------------------------+-------+-------+------+------|
-  | *Total time*                       | *53:01* |       |      |      |
+  | *Total time*                       | *74:15* |       |      |      |
   |----------------------------------+-------+-------+------+------|
-  | Log                              | 53:01 |       |      |      |
+  | Log                              | 74:15 |       |      |      |
   | \_  Week 1                       |       | 17:31 |      |      |
   | \_    <2026-09-20 Sun>           |       |       | 2:25 |      |
   | \_      Intuitive Sketching III  |       |       |      | 2:25 |
@@ -68,9 +68,27 @@
   | \_      Intuitive Sketching III  |       |       |      | 0:35 |
   | \_    <2026-10-10 Sat>           |       |       | 2:02 |      |
   | \_      Intuitive Sketching III  |       |       |      | 2:02 |
-  | \_  Week 4                       |       |  4:18 |      |      |
+  | \_  Week 4                       |       | 19:25 |      |      |
   | \_    <2026-10-11 Sun>           |       |       | 4:18 |      |
   | \_      Intuitive Sketching III  |       |       |      | 4:18 |
+  | \_    <2026-10-12 Mon>           |       |       | 3:18 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 3:18 |
+  | \_    <2026-10-13 Tue>           |       |       | 3:19 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 3:19 |
+  | \_    <2026-10-14 Wed>           |       |       | 4:09 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 4:09 |
+  | \_    <2026-10-15 Thu>           |       |       | 0:57 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 0:57 |
+  | \_    <2026-10-16 Fri>           |       |       | 1:44 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 1:44 |
+  | \_    <2026-10-17 Sat>           |       |       | 1:40 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 1:40 |
+  | \_  Week 5                       |       |  6:07 |      |      |
+  | \_    <2026-10-19 Mon>           |       |       | 2:56 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 2:56 |
+  | \_    <2026-10-20 Tue>           |       |       | 3:11 |      |
+  | \_      Intuitive Sketching III  |       |       |      | 2:34 |
+  | \_      Gouache Phase I          |       |       |      | 0:37 |
   #+END
 ** Week 1
 *** <2026-09-20 Sun>
@@ -221,4 +239,61 @@
      CLOCK: [2026-10-11 Sun 14:31]--[2026-10-11 Sun 14:57] =>  0:26
      CLOCK: [2026-10-11 Sun 10:37]--[2026-10-11 Sun 11:53] =>  1:16
      CLOCK: [2026-10-11 Sun 09:44]--[2026-10-11 Sun 10:09] =>  0:25
+     :END:
+*** <2026-10-12 Mon>
+**** DONE Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-12 Mon 19:08]--[2026-10-12 Mon 21:53] =>  2:45
+     CLOCK: [2026-10-12 Mon 18:00]--[2026-10-12 Mon 18:33] =>  0:33
+     :END:
+*** <2026-10-13 Tue>
+**** DONE Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-13 Tue 19:03]--[2026-10-13 Tue 21:55] =>  2:52
+     CLOCK: [2026-10-13 Tue 08:33]--[2026-10-13 Tue 09:00] =>  0:27
+     :END:
+*** <2026-10-14 Wed>
+**** DONE Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-14 Wed 19:30]--[2026-10-14 Wed 21:43] =>  2:13
+     CLOCK: [2026-10-14 Wed 07:00]--[2026-10-14 Wed 08:56] =>  1:56
+     :END:
+*** <2026-10-15 Thu>
+**** DONE Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-15 Thu 18:00]--[2026-10-15 Thu 18:57] =>  0:57
+     :END:
+*** <2026-10-16 Fri>
+**** TODO Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-16 Fri 17:00]--[2026-10-16 Fri 18:00] =>  1:00
+     CLOCK: [2026-10-16 Fri 08:15]--[2026-10-16 Fri 08:59] =>  0:44
+     :END:
+*** <2026-10-17 Sat>
+**** TODO Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-17 Sat 15:49]--[2026-10-17 Sat 16:19] =>  0:30
+     CLOCK: [2026-10-17 Sat 10:49]--[2026-10-17 Sat 11:59] =>  1:10
+     :END:
+** Week 5
+*** <2026-10-19 Mon>
+**** DONE Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-19 Mon 20:20]--[2026-10-19 Mon 22:18] =>  1:58
+     CLOCK: [2026-10-19 Mon 08:08]--[2026-10-19 Mon 09:06] =>  0:58
+     :END:
+*** <2026-10-20 Tue>
+**** DONE Intuitive Sketching III
+     :LOGBOOK:
+     CLOCK: [2026-10-20 Tue 19:55]--[2026-10-20 Tue 21:27] =>  1:32
+     CLOCK: [2026-10-20 Tue 08:40]--[2026-10-20 Tue 09:42] =>  1:02
+     :END:
+**** DONE Gouache Phase I
+     :LOGBOOK:
+     CLOCK: [2026-10-20 Tue 21:27]--[2026-10-20 Tue 22:04] =>  0:47
+     :END:
+*** <2026-10-21 Wed>
+**** DONE Gouache Phase I
+     :LOGBOOK:
+     CLOCK: [2026-10-21 Wed 19:26]--[2026-10-21 Wed 21:36] =>  2:10
      :END:
