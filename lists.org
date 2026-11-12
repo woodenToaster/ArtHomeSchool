@@ -242,7 +242,7 @@
 *** Simon Bisley
      - Slaine (first few books)
      - Lobo
-*** Dark Souls Concept art
+     - Judgment on Gotham
 *** Kevin Nowlan
     - Superman and Aliens (for lighting)
 *** Jorge Zaffino
@@ -261,26 +261,36 @@
     - Court of Owls Unwrapped
     - Dark Nights: Metal 1-6
     - Dark Nights: Heavy Metal 1-7
-*** Mike Mignola
+*** Mike Mignola - composition
     - Bram Stoker's Dracula
     - Hellboy
     - Batman Issues
     - Ironwolf : tech backgrounds
     - Aliens Absolution : tech backgrounds
-*** Marc Silvestri
+*** Marc Silvestri - gesture
     - Wolverine
     - Uncanny X-Men
     - King Conan
 *** Brian Hitch (perspective)
 *** Elric
 *** Sienkiewicz - Moby Dick
-*** Allen Davis - Excalibur
+*** Allen Davis - gesture
     - Chest construction
     - leg to hip connection
 *** Ascension - Finch
 *** Jim Cheung - Smoke
 *** Whilce Portacio - Wetworks
     - metal
+*** Jerome Opena - Uncanny X-Force
+*** Eduardo Rizzo - 100 bullets
+    - panel composition
+*** Joe Mad - gesture
+*** Mark Bagley -gesture
+    - ultimate spider-man
+*** Walt Simonson
+*** Robert de la Torre - Conan
+    - painted
+*** Mike Deodato Jr. - Marvel Art of
 ** Traditional
 *** Charles Dana Gibson
 *** Joseph Clemont Coll
@@ -302,6 +312,7 @@
 *** Betsinski
 *** Kim Jung Gi sketchbooks
 *** Ian McQue - ink
+*** Dark Souls
 * Second Year (<2021-05-31 Mon> to <2022-05-31 Tue>)
 ** Study strategy
 *** Learn
@@ -375,17 +386,22 @@
 ** Intuitive Sketching
 ** Original Art
 
-* High Priority Activities
-** TODO Intuitive Sketching - Heads
+* Schedule
+** TODO Oct - Nov: Torsos
+** TODO Nov - Dec: Arms and hands
+** TODO Dec - Jan: Legs and feet
+** TODO Jan - Feb: Finch Bridgman process
+** TODO Feb - Mar: Clothed Characters
+** TODO Mar - Apr: Perspective and Backgrounds
+** TODO Apr - May: Composition and Storytelling
 ** TODO Study artists
-** TODO Bridgman
 ** TODO Borrow from artists
 ** TODO Animation Human Body Structure Special Training
 * Pending Activities
 ** TODO Brokendraw's DFI 8 week plan
 ** TODO Adrian Smith Process
 ** Finch
-*** TODO Heads
+*** DONE Heads
 **** DONE Eyes
 **** DONE Noses
 **** DONE Mouth
@@ -424,7 +440,7 @@
 ** Intuitive Sketching
 *** DONE primitive forms
 *** DONE plants
-*** TODO heads
+*** DONE heads
 *** TODO torso
 *** TODO arms
 *** TODO legs
@@ -452,7 +468,7 @@
     - Elden Ring
     - Ghost of Tsushima
     - Mortal Kombat
-    - Dune
+    - Dune 2
     - Altered Beast
     - warhammer
     - Magic: The Gathering
@@ -462,7 +478,7 @@
     - Mistborn
     - Shanara
     - Drizzt
-    - Three Muskateers
+    - Three Musketeers
     - Count of Monte Cristo
     - Dostoevsky
     - Wheel of Time

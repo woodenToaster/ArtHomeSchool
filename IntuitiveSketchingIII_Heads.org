@@ -13,12 +13,12 @@
 
 * Log
   #+BEGIN: clocktable :scope subtree :maxlevel 6 :block thisyear
-  #+CAPTION: Clock summary at [2026-10-20 Tue 22:14], for the year 2026.
+  #+CAPTION: Clock summary at [2026-10-24 Sat 11:26], for the year 2026.
   | Headline                         | Time  |       |      |      |
   |----------------------------------+-------+-------+------+------|
-  | *Total time*                       | *74:15* |       |      |      |
+  | *Total time*                       | *76:25* |       |      |      |
   |----------------------------------+-------+-------+------+------|
-  | Log                              | 74:15 |       |      |      |
+  | Log                              | 76:25 |       |      |      |
   | \_  Week 1                       |       | 17:31 |      |      |
   | \_    <2026-09-20 Sun>           |       |       | 2:25 |      |
   | \_      Intuitive Sketching III  |       |       |      | 2:25 |
@@ -83,12 +83,14 @@
   | \_      Intuitive Sketching III  |       |       |      | 1:44 |
   | \_    <2026-10-17 Sat>           |       |       | 1:40 |      |
   | \_      Intuitive Sketching III  |       |       |      | 1:40 |
-  | \_  Week 5                       |       |  6:07 |      |      |
+  | \_  Week 5                       |       |  8:17 |      |      |
   | \_    <2026-10-19 Mon>           |       |       | 2:56 |      |
   | \_      Intuitive Sketching III  |       |       |      | 2:56 |
   | \_    <2026-10-20 Tue>           |       |       | 3:11 |      |
   | \_      Intuitive Sketching III  |       |       |      | 2:34 |
   | \_      Gouache Phase I          |       |       |      | 0:37 |
+  | \_    <2026-10-21 Wed>           |       |       | 2:10 |      |
+  | \_      Gouache Phase I          |       |       |      | 2:10 |
   #+END
 ** Week 1
 *** <2026-09-20 Sun>

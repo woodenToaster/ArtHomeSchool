@@ -62,20 +62,57 @@
     - borrow
 
 * Intuitive Sketching Framework
-** Phase I
-   - gesture
-   - basic anatomy
-   - bridgman
-** Phase II
-   - lighting
-** Phase III
-   - rendering
-** Phase IV
-   - original art
+** Phase I - linear form
+   - gesture :: 2 pages
+   - basic anatomy :: 2 pages
+   - rotate in space :: 2 pages
+** Phase II - lighting
+   - study photos :: 2 pages
+   - study artists :: 2 pages
+   - borrow from artists :: 2 pages
+     - 1 ref for pose, another for lighting
+     - lighting from memory
+** Phase III - halftones and color
+   - study artists rendering :: 1 pages
+   - borrow from artists rendering  :: 1 pages
+   - study artist color :: 1 pages
+   - borrow artist color :: 1 pages
+** Phase IV - original art
+   - borrow :: 1 page
 
-* Intuitive Sketching Subjects
-** TODO Heads
-** TODO Torso
-** TODO Arms and hands
-** TODO Legs and feet
-** TODO Clothing and armor
+* Learning Process
+** TODO Basic Shapes of a Figure
+   - vest for chest
+   - underwear for pelvis
+   - tubes for limbs
+** TODO Proportion Diagram
+** TODO Gesture Drawing
+   - just basic shapes
+   - do this every day
+   - capture the movement and feel of a pose
+   - double check proportions
+** TODO Basic Anatomy Placement
+   - use anatomy books or diagrams
+   - just get the basic shapes placed correctly
+   - get torso, back, arms, legs, and necks memorized
+** TODO Bridgman
+   - draw the book
+   - draw the book without looking
+** TODO Loomis
+   - heads
+** TODO Body Language and Facial Expressions
+   - Finch course
+** TODO Clothing and Folds
+   - Tom Fox book
+** TODO Perspective and Backgrounds
+** TODO Composition and Storytelling
+   - copy perspective angle from a panel and fill in your own background
+** TODO Study other Artists
+   - form
+   - light and shadow (single source)
+   - dynamic pose
+   - rendering
+   - backgrounds
+   - composition
+** TODO Shore up Weaknesses as they arise
+   - do pages to find weaknesses
