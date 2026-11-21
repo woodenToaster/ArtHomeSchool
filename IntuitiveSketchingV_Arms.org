@@ -1,0 +1,44 @@
+#+TITLE: Intuitive Sketching V - Arms
+#+AUTHOR: Chris Hogan
+#+DATE: <2026-11-18 Wed>
+#+STARTUP: nologdone
+#+STARTUP: show2levels
+
+* Classes
+** Intuitive Sketching V - Arms
+** Animation Human Body Structure Special Training
+
+* Log
+  #+BEGIN: clocktable :scope subtree :maxlevel 6 :block thisyear
+  #+CAPTION: Clock summary at [2026-11-20 Fri 22:40], for the year 2026.
+  | Headline               | Time |      |      |      |
+  |------------------------+------+------+------+------|
+  | *Total time*             | *5:20* |      |      |      |
+  |------------------------+------+------+------+------|
+  | Log                    | 5:20 |      |      |      |
+  | \_  Week 1             |      | 5:20 |      |      |
+  | \_    <2026-11-18 Wed> |      |      | 2:03 |      |
+  | \_      Arms           |      |      |      | 2:03 |
+  | \_    <2026-11-19 Thu> |      |      | 2:20 |      |
+  | \_      Arms           |      |      |      | 2:20 |
+  | \_    <2026-11-20 Fri> |      |      | 0:57 |      |
+  | \_      Arms           |      |      |      | 0:57 |
+  #+END
+** Week 1
+*** <2026-11-18 Wed>
+**** DONE Arms
+     :LOGBOOK:
+     CLOCK: [2026-11-18 Wed 20:11]--[2026-11-18 Wed 21:10] =>  0:59
+     CLOCK: [2026-11-18 Wed 07:57]--[2026-11-18 Wed 09:01] =>  1:04
+     :END:
+*** <2026-11-19 Thu>
+**** DONE Arms
+     :LOGBOOK:
+     CLOCK: [2026-11-19 Thu 19:24]--[2026-11-19 Thu 20:24] =>  1:00
+     CLOCK: [2026-11-19 Thu 07:49]--[2026-11-19 Thu 09:09] =>  1:20
+     :END:
+*** <2026-11-20 Fri>
+**** TODO Arms
+     :LOGBOOK:
+     CLOCK: [2026-11-20 Fri 08:10]--[2026-11-20 Fri 09:07] =>  0:57
+     :END:

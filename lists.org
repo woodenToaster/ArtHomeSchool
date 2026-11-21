@@ -3,12 +3,11 @@
 #+STARTUP: nologdone
 
 * Art Supplies
-** Arches hot press WC paper
 ** Acrylic matte medium
-** Staedtler, molotow and Faber Castell 0.25 mm fineliner
 ** Ohuhu markers
 ** Pagather acrylic markers
 ** airbrush
+** Princeton aqua elite long round brush 12
 
 * Art Books
 ** General
@@ -387,6 +386,7 @@
 ** Original Art
 
 * Schedule
+** DONE Sep - Oct: Heads
 ** TODO Oct - Nov: Torsos
 ** TODO Nov - Dec: Arms and hands
 ** TODO Dec - Jan: Legs and feet
@@ -408,8 +408,8 @@
 **** DONE Ears
 **** DONE Necks
 **** DONE Hair
-*** TODO Torso front
-*** TODO Torso back
+*** DONE Torso front
+*** DONE Torso back
 *** TODO Arms
 *** TODO Hands
 *** TODO Legs
@@ -417,6 +417,7 @@
 *** TODO Rendering
 *** TODO Line of Beauty
 *** TODO Clothed Figures
+*** TODO Bridgman
 ** Learn Squared
 *** TODO Aaron Limonick Ink Sketching classes
 ** Color With Kurt
@@ -436,6 +437,7 @@
 *** Active
 **** TODO Anatomy - tom fox
 **** TODO Clothed figures - tom fox
+**** TODO Animation Human Body Structure Special Training
 *** Passive
 ** Intuitive Sketching
 *** DONE primitive forms

@@ -81,7 +81,7 @@
    - borrow :: 1 page
 
 * Learning Process
-** TODO Basic Shapes of a Figure
+** DONE Basic Shapes of a Figure
    - vest for chest
    - underwear for pelvis
    - tubes for limbs
@@ -98,7 +98,7 @@
 ** TODO Bridgman
    - draw the book
    - draw the book without looking
-** TODO Loomis
+** DONE Loomis
    - heads
 ** TODO Body Language and Facial Expressions
    - Finch course
