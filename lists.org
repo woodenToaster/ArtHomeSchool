@@ -4,10 +4,9 @@
 
 * Art Supplies
 ** Acrylic matte medium
-** Ohuhu markers
-** Pagather acrylic markers
-** airbrush
-** Princeton aqua elite long round brush 12
+** Gouache
+*** white
+*** alizarin chrimson
 
 * Art Books
 ** General
@@ -249,6 +248,7 @@
 *** Jorge Jimenez
 *** Juan Jimenez
 *** Ryan Ottley
+    - foreshortening
 *** Al Williamson
 *** Wally Wood
 *** Kelly Jones - Deadman
@@ -287,9 +287,12 @@
 *** Mark Bagley -gesture
     - ultimate spider-man
 *** Walt Simonson
+    - foreshortening
 *** Robert de la Torre - Conan
     - painted
 *** Mike Deodato Jr. - Marvel Art of
+*** Jim Murray - Batman/Demon: A tragedy
+    - bisley style paintings
 ** Traditional
 *** Charles Dana Gibson
 *** Joseph Clemont Coll
@@ -387,16 +390,17 @@
 
 * Schedule
 ** DONE Sep - Oct: Heads
-** TODO Oct - Nov: Torsos
-** TODO Nov - Dec: Arms and hands
-** TODO Dec - Jan: Legs and feet
-** TODO Jan - Feb: Finch Bridgman process
-** TODO Feb - Mar: Clothed Characters
-** TODO Mar - Apr: Perspective and Backgrounds
-** TODO Apr - May: Composition and Storytelling
+** DONE Oct - Nov: Torsos
+** TODO Nov - Dec: Arms
+** TODO Dec - Jan: Legs
+** TODO Jan - Feb: Hands
+** TODO Feb - Apr: Finch Bridgman process
+** TODO Apr - May: Clothed Characters
+** TODO May - Jun: Perspective and Backgrounds
 ** TODO Study artists
 ** TODO Borrow from artists
 ** TODO Animation Human Body Structure Special Training
+** TODO Projects
 * Pending Activities
 ** TODO Brokendraw's DFI 8 week plan
 ** TODO Adrian Smith Process
@@ -418,15 +422,8 @@
 *** TODO Line of Beauty
 *** TODO Clothed Figures
 *** TODO Bridgman
-** Learn Squared
-*** TODO Aaron Limonick Ink Sketching classes
-** Color With Kurt
-*** DONE Procreate
 ** Watts
 *** TODO Illustration track
-** Kazone
-*** TODO Karl Kopinski
-*** TODO Kim Jung Gi
 ** Proko
 *** TODO Marshall Vandruff Perspective
 *** TODO Essentials of Painting - Tiffanie Mang
@@ -443,7 +440,7 @@
 *** DONE primitive forms
 *** DONE plants
 *** DONE heads
-*** TODO torso
+*** DONE torso
 *** TODO arms
 *** TODO legs
 *** TODO mannequin
@@ -454,9 +451,6 @@
 **** TODO castles
 **** TODO villages
 *** TODO architecture
-** Projects
-*** TODO Stormlight Archive
-*** TODO Warhammer
 
 * Potential Project Ideas
 ** Favorite games
