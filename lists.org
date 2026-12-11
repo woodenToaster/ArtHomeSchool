@@ -6,7 +6,7 @@
 ** Acrylic matte medium
 ** Gouache
 *** white
-*** alizarin chrimson
+*** permanent yellow deep
 
 * Art Books
 ** General
@@ -293,6 +293,10 @@
 *** Mike Deodato Jr. - Marvel Art of
 *** Jim Murray - Batman/Demon: A tragedy
     - bisley style paintings
+*** Michael Kaluda
+    - trees
+*** P. Craig Russel
+    - trees
 ** Traditional
 *** Charles Dana Gibson
 *** Joseph Clemont Coll
